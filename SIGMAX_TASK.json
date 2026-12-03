@@ -2,7 +2,7 @@
   "events": [
     {
       "name": "BIENVENIDO DE VUELTA",
-      "ends": "2026-11-10",
+      "ends": "2026-12-31",
       "alert": true,
       "rewards": [
         {
