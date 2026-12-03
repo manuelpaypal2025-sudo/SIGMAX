@@ -12,6 +12,10 @@
             "kind": "damage",
             "n": 1
           }
+        },
+        {
+          "type": "coin",
+          "amount": 100
         }
       ]
     }
