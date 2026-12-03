@@ -2,8 +2,8 @@
   "price": 1000,
   "basic": {
     "1": {
-      "type": "coin",
-      "amount": 50
+      "type": "skin",
+      "id": "inosuke"
     },
     "4": {
       "type": "coin",
