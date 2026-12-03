@@ -1,15 +1,13 @@
 {
   "mails": [
     {
-      "id": "69sbbsj",
+      "id": "Bnnnnbnn",
       "title": "RECOMPENSAS POR VERIFICACION",
       "message": "Bienvenido a Sigmax Private Server",
       "days": 7,
       "rewards": [
-        {
-          "type": "skin",
-          "id": "orochimaru"
-        }
+        "part:inosuke:pants",
+        "part:naruto:pants"
       ]
     }
   ]
