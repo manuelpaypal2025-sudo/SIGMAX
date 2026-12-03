@@ -4,16 +4,7 @@
     "1": {
       "type": "skin",
       "id": "inosuke"
-    },
-    "4": {
-      "type": "coin",
-      "amount": 25
     }
   },
-  "premium": {
-    "2": {
-      "type": "coin",
-      "amount": 200
-    }
-  }
+  "premium": {}
 }
