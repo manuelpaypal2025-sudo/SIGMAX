@@ -5,18 +5,7 @@
       "ends": "2026-12-31",
       "alert": true,
       "rewards": [
-        {
-          "type": "skin",
-          "id": "inosuke",
-          "mission": {
-            "kind": "damage",
-            "n": 1
-          }
-        },
-        {
-          "type": "coin",
-          "amount": 100
-        }
+        "part:orochimaru:pants"
       ]
     }
   ]
