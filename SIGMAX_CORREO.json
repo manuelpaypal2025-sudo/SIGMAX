@@ -6,7 +6,8 @@
       "message": "Bienvenido a Sigmax Private Server",
       "days": 7,
       "rewards": [
-        "diamond:80"
+        "diamond:1000",
+        "coin:500"
       ]
     }
   ]
