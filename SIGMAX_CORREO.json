@@ -1,13 +1,12 @@
 {
   "mails": [
     {
-      "id": "Bnnnnbnn",
+      "id": "Hjhvbb",
       "title": "RECOMPENSAS POR VERIFICACION",
       "message": "Bienvenido a Sigmax Private Server",
       "days": 7,
       "rewards": [
-        "part:inosuke:pants",
-        "part:naruto:top"
+        "diamond:80"
       ]
     }
   ]
