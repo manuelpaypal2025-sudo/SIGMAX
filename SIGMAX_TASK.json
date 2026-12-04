@@ -1,12 +1,9 @@
 {
   "events": [
     {
-      "id": "Bnnn",
       "name": "Nuevo evento",
       "ends": "2026-12-31",
-      "alert": true,
       "rewards": [
-        "diamond:100",
         "coin:100"
       ]
     }
