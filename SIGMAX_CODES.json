@@ -1,1 +1,11 @@
-//
+{
+  "codes": [
+    {
+      "code": "SIGMAX01",
+      "ends": "2026-12-31",
+      "rewards": [
+        "diamond:100"
+      ]
+    }
+  ]
+}
