@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "email": "manuel",
+    "salt": "c762aab54fe96e406dd832bf4c756fcb",
+    "hash": "0513d9815131bbfa8c5d2437c0f49441279be3df234f9c231c980f8b0848d6aa",
+    "created": "2026-12-12T20:18:21.523Z",
+    "data": {
+      "sx_uid": "00000001"
+    }
+  }
+]
