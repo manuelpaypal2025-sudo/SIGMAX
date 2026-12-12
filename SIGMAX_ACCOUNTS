@@ -12,13 +12,13 @@
       "sigmax_skin": "male",
       "sigmax_bpjson": "{\n  \"price\": 1,\n  \"basic\": {\n    \"1\": \"coin:10\",\n    \"4\": \"coin:5\",\n    \"7\": \"avatar:0\",\n    \"12\": \"coin:8\",\n    \"15\": \"coin:10\",\n    \"18\": \"coin:10\",\n    \"21\": \"coin:1\",\n    \"24\": \"coin:2\",\n    \"26\": \"coin:5\",\n    \"30\": \"coin:1\",\n    \"34\": \"coin:100\",\n    \"36\": \"diamond:1\",\n    \"39\": \"coin:1\",\n    \"42\": \"coin:4\",\n    \"45\": \"coin:2\",\n    \"47\": \"coin:12\",\n    \"50\": \"gloo:1\"\n  },\n  \"premium\": {\n    \"1\": \"diamond:2\",\n    \"3\": \"coin:100\",\n    \"5\": \"coin:10\",\n    \"7\": \"banner:1\",\n    \"8\": \"coin:1\",\n    \"10\": \"coin:16\",\n    \"13\": \"coin:12\",\n    \"16\": \"avatar:11\",\n    \"19\": \"coin:50\",\n    \"23\": \"coin:4\",\n    \"25\": \"banner:18\",\n    \"28\": \"coin:1\",\n    \"32\": \"coin:10\",\n    \"34\": \"coin:100\",\n    \"37\": \"gloo:5\",\n    \"40\": \"avatar:4\",\n    \"44\": \"diamond:1\",\n    \"47\": \"diamond:8\",\n    \"49\": \"diamond:10\",\n    \"50\": \"part:naruto:top\"\n  }\n}",
       "sigmax_cc": "{\"c\":\"US\",\"t\":1797108053430}",
-      "sigmax_fr2": "{\"f\":{},\"r\":{},\"s\":{},\"k\":{},\"q\":[]}",
+      "sigmax_fr2": "{\"f\":{\"140759583\":{\"name\":\"Jhosiel\",\"ts\":1797119251325}},\"r\":{},\"s\":{},\"k\":{\"140759583\":{\"name\":\"Jhosiel\",\"seen\":1797119251325,\"av\":2,\"bn\":0,\"lv\":0}},\"q\":[]}",
       "sigmax_mode": "br",
       "sigmax_rankcfg": "{\n  \"rewards\": {},\n  \"exclusive\": [\n    23,\n    20,\n    16,\n    12,\n    8\n  ]\n}\n",
       "sx_uid": "00000001",
       "sigmax_settings": "{\"gsm\":0,\"touch\":100,\"mouse\":100,\"vy\":100,\"inv\":0,\"fdrag\":1,\"aal\":1,\"res\":100,\"bri\":100,\"fps\":0,\"sfx\":100,\"mus\":100,\"mon\":1,\"lang\":\"en\",\"apA\":0,\"apM\":0,\"apG\":0,\"apE\":0,\"vib\":1,\"vibHit\":1,\"vibKill\":1,\"ntKill\":1,\"ntToast\":1}"
     },
-    "dataTs": 1797119188973
+    "dataTs": 1797119262065
   },
   {
     "email": "test",
