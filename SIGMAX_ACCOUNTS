@@ -45,5 +45,14 @@
       "sigmax_fr2": "{\"f\":{},\"r\":{},\"s\":{},\"k\":{},\"q\":[]}"
     },
     "dataTs": 1797115433478
+  },
+  {
+    "email": "oscarreyes34190106@gmail.com",
+    "salt": "15df0b5b7ca4dc6746b1a78c97d8e704",
+    "hash": "ba2e849c9255c40fdf5bb144a4a5fc9e11df9fb0491f9710e9ce257f43ad778f",
+    "created": "2026-12-12T22:44:34.675Z",
+    "data": {
+      "sx_uid": "00000003"
+    }
   }
 ]
