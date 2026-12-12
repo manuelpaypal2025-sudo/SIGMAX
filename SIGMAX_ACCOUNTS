@@ -5,10 +5,11 @@
     "hash": "0513d9815131bbfa8c5d2437c0f49441279be3df234f9c231c980f8b0848d6aa",
     "created": "2026-12-12T20:18:21.523Z",
     "data": {
+      "sigmax_mailtxt": "{\n  \"mails\": [\n    {\n      \"id\": \"mmx96zqol\",\n      \"title\": \"Nuevo correo\",\n      \"message\": \"\",\n      \"rewards\": [\n        \"gloo:2\",\n        \"diamond:100\",\n        \"banner:0\"\n      ]\n    }\n  ]\n}\n",
       "sigmax_skin": "male",
       "sigmax_fr2": "{\"f\":{},\"r\":{},\"s\":{},\"k\":{},\"q\":[]}",
       "sx_uid": "00000001"
     },
-    "dataTs": 1797106898998
+    "dataTs": 1797106981213
   }
 ]
