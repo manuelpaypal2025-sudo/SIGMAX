@@ -1,7 +1,9 @@
 {
   "price": 1,
   "basic": {
-    "1": "diamond:99999"
+    "1": "coin:100"
   },
-  "premium": {}
+  "premium": {
+    "1": "diamond:100"
+  }
 }
