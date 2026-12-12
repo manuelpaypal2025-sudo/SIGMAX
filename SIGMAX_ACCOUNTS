@@ -16,6 +16,8 @@
       "sigmax_mode": "br",
       "sigmax_skin": "male",
       "sigmax_cc": "{\"c\":\"US\",\"t\":1797040954505}"
-    }
+    },
+    "banned": true,
+    "banReason": "POR BUEN ABUSADOR"
   }
 ]
