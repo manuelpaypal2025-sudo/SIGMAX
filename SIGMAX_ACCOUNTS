@@ -32,5 +32,13 @@
       "sigmax_evstat": "{\"dmg\":400,\"kills\":2,\"matches\":0,\"wins\":0}"
     },
     "dataTs": 1797099176589
+  },
+  {
+    "sx_uid": "00000001",
+    "email": "manu",
+    "salt": "91658107726114884c3ecb4f86908033",
+    "hash": "5295fc91b5fc435960f9dd57ec7077e0ca603cb597e322557c9f8b2b4a3626d2",
+    "created": "2026-12-12T18:45:29.034Z",
+    "data": null
   }
 ]
