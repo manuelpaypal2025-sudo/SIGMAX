@@ -27,8 +27,8 @@
     "created": "2026-12-12T20:36:17.942Z",
     "data": {
       "sigmax_mod": "1",
-      "sigmax_cc": "{\"c\":\"US\",\"t\":1797108035839}",
       "sigmax_bpjson": "{\n  \"price\": 1,\n  \"basic\": {\n    \"1\": \"coin:10\",\n    \"4\": \"coin:5\",\n    \"7\": \"avatar:0\",\n    \"12\": \"coin:8\",\n    \"15\": \"coin:10\",\n    \"18\": \"coin:10\",\n    \"21\": \"coin:1\",\n    \"24\": \"coin:2\",\n    \"26\": \"coin:5\",\n    \"30\": \"coin:1\",\n    \"34\": \"coin:100\",\n    \"36\": \"diamond:1\",\n    \"39\": \"coin:1\",\n    \"42\": \"coin:4\",\n    \"45\": \"coin:2\",\n    \"47\": \"coin:12\",\n    \"50\": \"gloo:1\"\n  },\n  \"premium\": {\n    \"1\": \"diamond:2\",\n    \"3\": \"coin:100\",\n    \"5\": \"coin:10\",\n    \"7\": \"banner:1\",\n    \"8\": \"coin:1\",\n    \"10\": \"coin:16\",\n    \"13\": \"coin:12\",\n    \"16\": \"avatar:11\",\n    \"19\": \"coin:50\",\n    \"23\": \"coin:4\",\n    \"25\": \"banner:18\",\n    \"28\": \"coin:1\",\n    \"32\": \"coin:10\",\n    \"34\": \"coin:100\",\n    \"37\": \"gloo:5\",\n    \"40\": \"avatar:4\",\n    \"44\": \"diamond:1\",\n    \"47\": \"diamond:8\",\n    \"49\": \"diamond:10\",\n    \"50\": \"part:naruto:top\"\n  }\n}",
+      "sigmax_cc": "{\"c\":\"US\",\"t\":1797108035839}",
       "sigmax_ver": "1",
       "sigmax_evjson": "{\n  \"events\": [\n    {\n      \"name\": \"Nuevo evento\",\n      \"ends\": \"2026-12-31\",\n      \"rewards\": [\n        \"coin:100\"\n      ]\n    }\n  ]\n}\n",
       "sigmax_mode": "br",
@@ -44,6 +44,6 @@
       "sigmax_wear_parts": "{\"head\":\"\",\"top\":\"inosuke\",\"pants\":\"\",\"shoes\":\"\"}",
       "sigmax_fr2": "{\"f\":{},\"r\":{},\"s\":{},\"k\":{},\"q\":[]}"
     },
-    "dataTs": 1797114849571
+    "dataTs": 1797115379796
   }
 ]
