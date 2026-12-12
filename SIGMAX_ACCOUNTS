@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "email": "manuel",
+    "salt": "fb1243afdedaa294dd80cbd9e29094b0",
+    "hash": "78ecc5f0d6485e9b9673049f6508bd20dc31c797d1f5a2e8f2717a7206cbb5cf",
+    "created": "2026-12-12T14:58:27.969Z",
+    "data": null
+  }
+]
