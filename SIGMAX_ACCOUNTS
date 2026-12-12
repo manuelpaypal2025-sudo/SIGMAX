@@ -4,6 +4,15 @@
     "salt": "82cecb67ae38bad36bd6647dc426daf5",
     "hash": "aeacc4f998bdc8e393c8b4054a2e05d63d32515601f3d30360ed4cefebf5e33b",
     "created": "2026-12-11T22:47:21.782Z",
-    "data": null
+    "data": {
+      "sigmax_bp": "{\"date\":\"2026-12-11\",\"exp\":0,\"m\":[{\"t\":\"play\",\"g\":1,\"e\":20,\"p\":0,\"c\":0},{\"t\":\"head\",\"g\":3,\"e\":40,\"p\":0,\"c\":0},{\"t\":\"win\",\"g\":1,\"e\":60,\"p\":0,\"c\":0}]}",
+      "sigmax_evjson": "{\n  \"events\": [\n    {\n      \"name\": \"Nuevo evento\",\n      \"ends\": \"2026-12-31\",\n      \"rewards\": [\n        \"coin:100\"\n      ]\n    }\n  ]\n}\n",
+      "sigmax_rankcfg": "",
+      "sigmax_bpjson": "{\n  \"price\": 1,\n  \"basic\": {\n    \"1\": \"diamond:99999\"\n  },\n  \"premium\": {}\n}",
+      "sigmax_mailtxt": "{\n  \"mails\": [\n    {\n      \"id\": \"mmx96zqol\",\n      \"title\": \"Nuevo correo\",\n      \"message\": \"\",\n      \"rewards\": [\n        \"gloo:2\",\n        \"diamond:100\",\n        \"banner:0\"\n      ]\n    }\n  ]\n}\n",
+      "sigmax_fr2": "{\"f\":{},\"r\":{},\"s\":{},\"k\":{},\"q\":[]}",
+      "sigmax_mode": "br",
+      "sigmax_skin": "male"
+    }
   }
 ]
