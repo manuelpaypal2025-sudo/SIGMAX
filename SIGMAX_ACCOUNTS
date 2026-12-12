@@ -54,5 +54,14 @@
     "data": {
       "sx_uid": "00000003"
     }
+  },
+  {
+    "email": "joellgomezg@gmail.com",
+    "salt": "b3fcaa7132bff519d4d792ac69684379",
+    "hash": "f1629d0eb09084f33739047bb4f04cbf0c9ae97598e7e7793cfa72a3f3997e60",
+    "created": "2026-12-12T23:38:39.440Z",
+    "data": {
+      "sx_uid": "00000004"
+    }
   }
 ]
