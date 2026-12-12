@@ -12,20 +12,23 @@
       "sigmax_bp": "{\"date\":\"2026-12-12\",\"exp\":0,\"m\":[{\"t\":\"play\",\"g\":1,\"e\":20,\"p\":0,\"c\":0},{\"t\":\"head\",\"g\":3,\"e\":40,\"p\":2,\"c\":0},{\"t\":\"kill\",\"g\":10,\"e\":60,\"p\":2,\"c\":0}]}",
       "sigmax_skin": "kiler",
       "sigmax_bpcb2": "{}",
+      "sigmax_ver": "1",
       "sigmax_cc": "{\"c\":\"US\",\"t\":1797087610051}",
       "sigmax_bpjson": "{\n  \"price\": 1,\n  \"basic\": {\n    \"1\": \"coin:10\",\n    \"4\": \"coin:5\",\n    \"7\": \"avatar:0\",\n    \"12\": \"coin:8\",\n    \"15\": \"coin:10\",\n    \"18\": \"coin:10\",\n    \"21\": \"coin:1\",\n    \"24\": \"coin:2\",\n    \"26\": \"coin:5\",\n    \"30\": \"coin:1\",\n    \"34\": \"coin:100\",\n    \"36\": \"diamond:1\",\n    \"39\": \"coin:1\",\n    \"42\": \"coin:4\",\n    \"45\": \"coin:2\",\n    \"47\": \"coin:12\",\n    \"50\": \"gloo:1\"\n  },\n  \"premium\": {\n    \"1\": \"diamond:2\",\n    \"3\": \"coin:100\",\n    \"5\": \"coin:10\",\n    \"7\": \"banner:1\",\n    \"8\": \"coin:1\",\n    \"10\": \"coin:16\",\n    \"13\": \"coin:12\",\n    \"16\": \"avatar:11\",\n    \"19\": \"coin:50\",\n    \"23\": \"coin:4\",\n    \"25\": \"banner:18\",\n    \"28\": \"coin:1\",\n    \"32\": \"coin:10\",\n    \"34\": \"coin:100\",\n    \"37\": \"gloo:5\",\n    \"40\": \"avatar:4\",\n    \"44\": \"diamond:1\",\n    \"47\": \"diamond:8\",\n    \"49\": \"diamond:10\",\n    \"50\": \"part:naruto:top\"\n  }\n}",
       "sigmax_fr2": "{\"f\":{},\"r\":{},\"s\":{},\"k\":{},\"q\":[]}",
       "sigmax_mode": "lobo",
       "sigmax_rankcfg": "{\n  \"rewards\": {},\n  \"exclusive\": [\n    23,\n    20,\n    16,\n    12,\n    8\n  ]\n}\n",
       "sx_uid": "603260760",
+      "sigmax_vercode": "909090",
       "sigmax_diamonds": "99999",
-      "sigmax_coins": "200",
+      "sigmax_coins": "210",
       "sigmax_evbase": "{\"Nuevo evento\":{\"dmg\":0,\"kills\":0,\"matches\":0,\"wins\":0}}",
-      "sigmax_bpc2": "{\"1\":\"[\\\"coin\\\",null,100]\"}",
+      "sigmax_mod": "1",
+      "sigmax_bpc2": "{\"1\":\"[\\\"coin\\\",null,10]\"}",
       "sigmax_evclaim": "{\"Nuevo evento\":{\"0\":1}}",
       "sigmax_settings": "{\"gsm\":0,\"touch\":100,\"mouse\":100,\"vy\":100,\"inv\":0,\"fdrag\":1,\"aal\":1,\"res\":100,\"bri\":100,\"fps\":0,\"sfx\":100,\"mus\":100,\"mon\":1,\"lang\":\"en\",\"apA\":0,\"apM\":0,\"apG\":0,\"apE\":0,\"vib\":1,\"vibHit\":1,\"vibKill\":1,\"ntKill\":1,\"ntToast\":1}",
       "sigmax_evstat": "{\"dmg\":400,\"kills\":2,\"matches\":0,\"wins\":0}"
     },
-    "dataTs": 1797091089487
+    "dataTs": 1797091149988
   }
 ]
