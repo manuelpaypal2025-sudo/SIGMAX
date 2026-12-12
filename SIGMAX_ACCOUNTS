@@ -14,15 +14,17 @@
       "sigmax_ver": "1",
       "sigmax_cc": "{\"c\":\"US\",\"t\":1797108053430}",
       "sigmax_fr2": "{\"f\":{\"140759583\":{\"name\":\"Jhosiel\",\"ts\":1797119251325}},\"r\":{},\"s\":{},\"k\":{\"140759583\":{\"name\":\"Jhosiel\",\"seen\":1797119251325,\"av\":2,\"bn\":0,\"lv\":0}},\"q\":[]}",
-      "sigmax_mode": "br",
+      "sigmax_mode": "lobo",
       "sigmax_rankcfg": "{\n  \"rewards\": {},\n  \"exclusive\": [\n    23,\n    20,\n    16,\n    12,\n    8\n  ]\n}\n",
       "sx_uid": "00000001",
       "sigmax_wear_parts": "{\"head\":\"inosuke\",\"top\":\"inosuke\",\"pants\":\"naruto\",\"shoes\":\"naruto\"}",
       "sigmax_vercode": "909090",
+      "sigmax_layout": "{\"wep\":{\"x\":0.10735511779785156,\"y\":-0.19417453342013888,\"s\":0.45}}",
       "sigmax_mod": "1",
+      "sigmax_emo": "[0,1,2,3,5,4,-1,-1]",
       "sigmax_settings": "{\"gsm\":0,\"touch\":100,\"mouse\":100,\"vy\":100,\"inv\":0,\"fdrag\":1,\"aal\":1,\"res\":100,\"bri\":100,\"fps\":0,\"sfx\":100,\"mus\":100,\"mon\":1,\"lang\":\"en\",\"apA\":0,\"apM\":0,\"apG\":0,\"apE\":0,\"vib\":1,\"vibHit\":1,\"vibKill\":1,\"ntKill\":1,\"ntToast\":1}"
     },
-    "dataTs": 1797119292503
+    "dataTs": 1797119352274
   },
   {
     "email": "test",
