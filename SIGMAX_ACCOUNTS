@@ -13,6 +13,7 @@
       "sigmax_bpcb2": "{}",
       "sigmax_cc": "{\"c\":\"US\",\"t\":1797087610051}",
       "sigmax_mode": "lobo",
+      "sigmax_fr2": "{\"f\":{},\"r\":{},\"s\":{},\"k\":{},\"q\":[]}",
       "sx_uid": "603260760",
       "sigmax_diamonds": "99999",
       "sigmax_coins": "100",
@@ -22,6 +23,6 @@
       "sigmax_settings": "{\"gsm\":0,\"touch\":100,\"mouse\":100,\"vy\":100,\"inv\":0,\"fdrag\":1,\"aal\":1,\"res\":100,\"bri\":100,\"fps\":0,\"sfx\":100,\"mus\":100,\"mon\":1,\"lang\":\"en\",\"apA\":0,\"apM\":0,\"apG\":0,\"apE\":0,\"vib\":1,\"vibHit\":1,\"vibKill\":1,\"ntKill\":1,\"ntToast\":1}",
       "sigmax_evstat": "{\"dmg\":400,\"kills\":2,\"matches\":0,\"wins\":0}"
     },
-    "dataTs": 1797088482367
+    "dataTs": 1797090028577
   }
 ]
