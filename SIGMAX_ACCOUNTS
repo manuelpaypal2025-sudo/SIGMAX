@@ -80,5 +80,14 @@
     "data": {
       "sx_uid": "00000005"
     }
+  },
+  {
+    "email": "enyerjafethgarciaorellana@gmail.com",
+    "salt": "ae019f97c18e7c0d09a0f703e779760a",
+    "hash": "b7f99e218c34e68d3161eb07bc3c958cd0c81ea589e6760b4df0cc0480c0d789",
+    "created": "2026-12-13T18:44:46.442Z",
+    "data": {
+      "sx_uid": "00000006"
+    }
   }
 ]
