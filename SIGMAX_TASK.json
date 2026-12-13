@@ -6,6 +6,27 @@
       "rewards": [
         "coin:100"
       ]
+    },
+    {
+      "name": "Nuevo evento",
+      "rewards": [
+        "coin:1000",
+        "skin:naruto",
+        {
+          "item": "diamond:100",
+          "mission": {
+            "kind": "kills",
+            "n": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "Nuevo evento",
+      "rewards": [
+        "diamond:250",
+        "gloo:4"
+      ]
     }
   ]
 }
