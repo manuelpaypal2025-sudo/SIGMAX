@@ -71,5 +71,14 @@
     "data": {
       "sx_uid": "00000004"
     }
+  },
+  {
+    "email": "guillenmaikelis1@gmail.com",
+    "salt": "c35f49bafc7b07e8375669cb03ba17f4",
+    "hash": "8305fc0dd1efbd9c36406705694ad4702eb85d0dc0028a55c24e44372267da6d",
+    "created": "2026-12-13T01:45:58.056Z",
+    "data": {
+      "sx_uid": "00000005"
+    }
   }
 ]
