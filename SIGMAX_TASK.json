@@ -3,6 +3,8 @@
     {
       "name": "Nuevo evento",
       "ends": "2026-12-31",
+      "bg": "https://i.postimg.cc/fb4rgSb8/1797208593131.jpg",
+      "alert": true,
       "rewards": [
         "coin:100"
       ]
