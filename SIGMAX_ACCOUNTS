@@ -57,7 +57,7 @@
       "sigmax_mailtxt": "{\n  \"mails\": [\n    {\n      \"id\": \"mmx96zqol\",\n      \"title\": \"Nuevo correo\",\n      \"message\": \"\",\n      \"rewards\": [\n        \"gloo:2\",\n        \"diamond:100\",\n        \"banner:0\"\n      ]\n    }\n  ]\n}\n",
       "sigmax_fr2": "{\"f\":{},\"r\":{},\"s\":{},\"k\":{},\"q\":[]}"
     },
-    "dataTs": 1797802629939
+    "dataTs": 1797804416879
   },
   {
     "email": "oscarreyes34190106@gmail.com",
