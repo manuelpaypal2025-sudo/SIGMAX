@@ -1,0 +1,19 @@
+{
+  "events": [
+    {
+      "name": "Tienda Misteriosa",
+      "ends": "2026-12-31",
+      "min": 25,
+      "max": 90,
+      "rerollCost": 300,
+      "alert": true,
+      "items": [
+        {
+          "reward": "skin:narutoz",
+          "price": 250,
+          "limit": 1
+        }
+      ]
+    }
+  ]
+}
