@@ -13,13 +13,13 @@
       "sigmax_layout": "{\"wep\":{\"x\":0.10735511779785156,\"y\":-0.19417453342013888,\"s\":0.45}}",
       "sigmax_emo": "[0,1,2,3,5,4,-1,-1]",
       "sigmax_evstat": "{\"dmg\":0,\"kills\":0,\"matches\":2,\"wins\":2}",
-      "sigmax_nick": "manuel",
       "sigmax_evjson": "{\n  \"events\": [\n    {\n      \"name\": \"Nuevo evento\",\n      \"ends\": \"2026-12-31\",\n      \"bg\": \"https://i.postimg.cc/fb4rgSb8/1797208593131.jpg\",\n      \"alert\": true,\n      \"rewards\": [\n        \"coin:100\"\n      ]\n    },\n    {\n      \"name\": \"Nuevo evento\",\n      \"rewards\": [\n        \"coin:1000\",\n        \"skin:naruto\",\n        {\n          \"item\": \"diamond:100\",\n          \"mission\": {\n            \"kind\": \"kills\",\n            \"n\": 2\n          }\n        }\n      ]\n    },\n    {\n      \"name\": \"Nuevo evento\",\n      \"rewards\": [\n        \"diamond:250\",\n        \"gloo:4\"\n      ]\n    }\n  ]\n}\n",
+      "sigmax_nick": "manuel",
       "sigmax_mys": "{\"Tienda Misteriosa\":{\"d\":80,\"rp\":0,\"b\":{}}}",
       "sigmax_ver": "1",
       "sigmax_cc": "{\"c\":\"VE\",\"t\":1797802035125}",
-      "sigmax_fr2": "{\"f\":{\"140759583\":{\"name\":\"Jhosiel\",\"ts\":1797119251325}},\"r\":{},\"s\":{},\"k\":{\"140759583\":{\"name\":\"Jhosiel\",\"seen\":1797119621109,\"av\":2,\"bn\":0,\"lv\":0}},\"q\":[]}",
       "sigmax_mode": "lobo",
+      "sigmax_fr2": "{\"f\":{\"140759583\":{\"name\":\"Jhosiel\",\"ts\":1797119251325}},\"r\":{},\"s\":{},\"k\":{\"140759583\":{\"name\":\"Jhosiel\",\"seen\":1797119621109,\"av\":2,\"bn\":0,\"lv\":0}},\"q\":[]}",
       "sigmax_rankcfg": "{\n  \"rewards\": {}\n}\n",
       "sx_uid": "00000001",
       "sigmax_wear_parts": "{\"head\":\"inosuke\",\"top\":\"inosuke\",\"pants\":\"naruto\",\"shoes\":\"naruto\"}",
@@ -29,7 +29,7 @@
       "sigmax_frh": "{\"h\":{\"140759583\":265},\"gd\":{},\"m\":{},\"n\":{},\"q\":[],\"g\":{}}",
       "sigmax_settings": "{\"gsm\":0,\"touch\":100,\"mouse\":100,\"vy\":100,\"inv\":0,\"fdrag\":1,\"aal\":1,\"res\":100,\"bri\":100,\"fps\":0,\"sfx\":100,\"mus\":100,\"mon\":1,\"lang\":\"en\",\"apA\":0,\"apM\":0,\"apG\":0,\"apE\":0,\"vib\":1,\"vibHit\":1,\"vibKill\":1,\"ntKill\":1,\"ntToast\":1}"
     },
-    "dataTs": 1797804321876
+    "dataTs": 1797852396546
   },
   {
     "email": "test",
