@@ -40,14 +40,14 @@
       "sigmax_cc": "{\"c\":\"VE\",\"t\":1797802609320}",
       "sigmax_mode": "br",
       "sigmax_rankcfg": "{\n  \"rewards\": {}\n}\n",
-      "sigmax_nick": "test",
-      "sigmax_bp": "{\"date\":\"2026-12-20\",\"exp\":0,\"m\":[{\"t\":\"kill\",\"g\":3,\"e\":20,\"p\":0,\"c\":0},{\"t\":\"head\",\"g\":3,\"e\":40,\"p\":0,\"c\":0},{\"t\":\"win\",\"g\":1,\"e\":60,\"p\":0,\"c\":0}]}",
       "sigmax_emo": "[0,1,2,3,4,5,8,6]",
+      "sigmax_nick": "test",
+      "sigmax_bp": "{\"date\":\"2026-12-21\",\"exp\":0,\"m\":[{\"t\":\"kill\",\"g\":3,\"e\":20,\"p\":0,\"c\":0},{\"t\":\"play\",\"g\":2,\"e\":40,\"p\":0,\"c\":0},{\"t\":\"win\",\"g\":1,\"e\":60,\"p\":0,\"c\":0}]}",
       "sigmax_evbase": "{\"Nuevo evento\":{\"dmg\":0,\"kills\":0,\"matches\":0,\"wins\":0}}",
       "sigmax_wear_parts": "{\"head\":\"\",\"top\":\"inosuke\",\"pants\":\"\",\"shoes\":\"\"}",
       "sigmax_mod": "1",
-      "sigmax_ver": "1",
       "sigmax_bpjson": "{\n  \"price\": 1,\n  \"basic\": {\n    \"1\": \"coin:10\",\n    \"4\": \"coin:5\",\n    \"7\": \"avatar:0\",\n    \"12\": \"coin:8\",\n    \"15\": \"coin:10\",\n    \"18\": \"coin:10\",\n    \"21\": \"coin:1\",\n    \"24\": \"coin:2\",\n    \"26\": \"coin:5\",\n    \"30\": \"coin:1\",\n    \"34\": \"coin:100\",\n    \"36\": \"diamond:1\",\n    \"39\": \"coin:1\",\n    \"42\": \"coin:4\",\n    \"45\": \"coin:2\",\n    \"47\": \"coin:12\",\n    \"50\": \"gloo:1\"\n  },\n  \"premium\": {\n    \"1\": \"diamond:2\",\n    \"3\": \"coin:100\",\n    \"5\": \"coin:10\",\n    \"7\": \"banner:1\",\n    \"8\": \"coin:1\",\n    \"10\": \"coin:16\",\n    \"13\": \"coin:12\",\n    \"16\": \"avatar:11\",\n    \"19\": \"coin:50\",\n    \"23\": \"coin:4\",\n    \"25\": \"banner:18\",\n    \"28\": \"coin:1\",\n    \"32\": \"coin:10\",\n    \"34\": \"coin:100\",\n    \"37\": \"gloo:5\",\n    \"40\": \"avatar:4\",\n    \"44\": \"diamond:1\",\n    \"47\": \"diamond:8\",\n    \"49\": \"diamond:10\",\n    \"50\": \"part:naruto:top\"\n  }\n}",
+      "sigmax_ver": "1",
       "sigmax_evjson": "{\n  \"events\": [\n    {\n      \"name\": \"Nuevo evento\",\n      \"ends\": \"2026-12-31\",\n      \"bg\": \"https://i.postimg.cc/fb4rgSb8/1797208593131.jpg\",\n      \"alert\": true,\n      \"rewards\": [\n        \"coin:100\"\n      ]\n    },\n    {\n      \"name\": \"Nuevo evento\",\n      \"rewards\": [\n        \"coin:1000\",\n        \"skin:naruto\",\n        {\n          \"item\": \"diamond:100\",\n          \"mission\": {\n            \"kind\": \"kills\",\n            \"n\": 2\n          }\n        }\n      ]\n    },\n    {\n      \"name\": \"Nuevo evento\",\n      \"rewards\": [\n        \"diamond:250\",\n        \"gloo:4\"\n      ]\n    }\n  ]\n}\n",
       "sx_uid": "00000002",
       "sigmax_vercode": "909090",
@@ -57,7 +57,7 @@
       "sigmax_mailtxt": "{\n  \"mails\": [\n    {\n      \"id\": \"mmx96zqol\",\n      \"title\": \"Nuevo correo\",\n      \"message\": \"\",\n      \"rewards\": [\n        \"gloo:2\",\n        \"diamond:100\",\n        \"banner:0\"\n      ]\n    }\n  ]\n}\n",
       "sigmax_fr2": "{\"f\":{},\"r\":{},\"s\":{},\"k\":{},\"q\":[]}"
     },
-    "dataTs": 1797851166786
+    "dataTs": 1797852344828
   },
   {
     "email": "oscarreyes34190106@gmail.com",
