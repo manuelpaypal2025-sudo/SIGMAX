@@ -3,7 +3,7 @@
     {
       "name": "Tienda Misteriosa",
       "bg": "https://www.image2url.com/r2/default/images/1797805020399-15c6f412-464b-41f7-8cf0-ad368879fbf2.png",
-      "ends": "2026-12-31",
+      "ends": "2027-01-31",
       "min": 25,
       "max": 90,
       "rerollCost": 300,
