@@ -13,6 +13,46 @@
           "reward": "skin:narutoz",
           "price": 250,
           "limit": 1
+        },
+        {
+          "reward": "skin:naruto",
+          "price": 100,
+          "limit": 1
+        },
+        {
+          "reward": "skin:pain",
+          "price": 100,
+          "limit": 1
+        },
+        {
+          "reward": "skin:sasuke",
+          "price": 100,
+          "limit": 1
+        },
+        {
+          "reward": "skin:kurama",
+          "price": 100,
+          "limit": 1
+        },
+        {
+          "reward": "skin:orochimaru",
+          "price": 100,
+          "limit": 1
+        },
+        {
+          "reward": "avatar:1",
+          "price": 100,
+          "limit": 1
+        },
+        {
+          "reward": "emote:4",
+          "price": 100,
+          "limit": 1
+        },
+        {
+          "reward": "skin:pain",
+          "price": 100,
+          "limit": 1
         }
       ]
     }
